@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri — Nova Dental</title>
+  <meta name="description" content="Kliniğimizden kareler, tedavi anları ve mutlu gülüşler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23121212'/><circle cx='50' cy='50' r='16' fill='white'/></svg>">
+</head>
+<body>
+
+<div class="canvas">
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+        Nova Dental
+      </a>
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="index.html">Anasayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="galeri.html" class="active">Galeri</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+      <div class="head-cta">
+        <a href="randevu.html" class="btn">Randevu Al
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="burger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <a class="m-link" href="index.html"><small>01</small>Anasayfa</a>
+    <a class="m-link" href="hizmetler.html"><small>02</small>Hizmetler</a>
+    <a class="m-link" href="hakkimizda.html"><small>03</small>Hakkımızda</a>
+    <a class="m-link" href="galeri.html"><small>04</small>Galeri</a>
+    <a class="m-link" href="blog.html"><small>05</small>Blog</a>
+    <a class="m-link" href="randevu.html"><small>06</small>Randevu</a>
+    <div class="m-foot">
+      <span class="chip"><span class="dot"></span>Nişantaşı, İstanbul</span>
+      <span class="chip"><span class="dot"></span>+90 212 000 00 00</span>
+    </div>
+  </div>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" data-reveal><a href="index.html">Anasayfa</a><span class="sep">/</span><span>Galeri</span></nav>
+      <h1 class="h-1" data-reveal style="--d:.05s">Sıcaklığı<br>fotoğraflar taşır.</h1>
+      <p class="lead" data-reveal style="--d:.12s">Kliniğimiz, tedavilerimiz ve bizi biz yapan gülüşler. Büyütmek için bir kareye dokunun.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section tight" style="padding-top:0">
+    <div class="wrap">
+      <div class="filter-bar" data-target="#galGrid" data-reveal>
+        <button class="f-chip active" data-filter="all">Tümü</button>
+        <button class="f-chip" data-filter="klinik">Klinik</button>
+        <button class="f-chip" data-filter="tedavi">Tedavi</button>
+        <button class="f-chip" data-filter="gulus">Gülüşler</button>
+      </div>
+
+      <div class="gallery-grid" id="galGrid">
+        <div class="g-item filterable" data-cat="klinik" data-cursor="Büyüt" data-reveal style="--d:0s">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80&auto=format&fit=crop" alt="Tedavi odası">
+          <span class="g-cap">Tedavi Odası 01</span>
+        </div>
+        <div class="g-item filterable" data-cat="tedavi" data-cursor="Büyüt" data-reveal style="--d:.05s">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80&auto=format&fit=crop" alt="Hekim hasta ile ilgileniyor">
+          <span class="g-cap">Kontrol Seansı</span>
+        </div>
+        <div class="g-item filterable" data-cat="gulus" data-cursor="Büyüt" data-reveal style="--d:.1s">
+          <img src="https://images.unsplash.com/photo-1609840112855-9ab5ad8f66e4?w=800&q=80&auto=format&fit=crop" alt="Gülümseyen hasta">
+          <span class="g-cap">Gülüş Tasarımı Sonrası</span>
+        </div>
+        <div class="g-item filterable" data-cat="klinik" data-cursor="Büyüt" data-reveal style="--d:0s">
+          <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=800&q=80&auto=format&fit=crop" alt="Klinik bekleme alanı">
+          <span class="g-cap">Bekleme Salonu</span>
+        </div>
+        <div class="g-item filterable" data-cat="tedavi" data-cursor="Büyüt" data-reveal style="--d:.05s">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80&auto=format&fit=crop" alt="Dijital planlama ekranı">
+          <span class="g-cap">Dijital Planlama</span>
+        </div>
+        <div class="g-item filterable" data-cat="gulus" data-cursor="Büyüt" data-reveal style="--d:.1s">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80&auto=format&fit=crop" alt="Mutlu hasta portresi">
+          <span class="g-cap">İmplant · 1. Yıl Kontrolü</span>
+        </div>
+        <div class="g-item filterable" data-cat="tedavi" data-cursor="Büyüt" data-reveal style="--d:0s">
+          <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=800&q=80&auto=format&fit=crop" alt="Steril ekipmanlar">
+          <span class="g-cap">Sterilizasyon Protokolü</span>
+        </div>
+        <div class="g-item filterable" data-cat="klinik" data-cursor="Büyüt" data-reveal style="--d:.05s">
+          <img src="https://images.unsplash.com/photo-1581591524425-c7e0978865fc?w=800&q=80&auto=format&fit=crop" alt="Klinik koridoru">
+          <span class="g-cap">Resepsiyon</span>
+        </div>
+        <div class="g-item filterable" data-cat="gulus" data-cursor="Büyüt" data-reveal style="--d:.1s">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80&auto=format&fit=crop" alt="Gülümseyen erkek hasta">
+          <span class="g-cap">İnvisalign · Final</span>
+        </div>
+        <div class="g-item filterable" data-cat="tedavi" data-cursor="Büyüt" data-reveal style="--d:0s">
+          <img src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?w=800&q=80&auto=format&fit=crop" alt="Hekim detay çalışması">
+          <span class="g-cap">Zirkonyum Yerleştirme</span>
+        </div>
+        <div class="g-item filterable" data-cat="gulus" data-cursor="Büyüt" data-reveal style="--d:.05s">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=80&auto=format&fit=crop" alt="Gülümseyen kadın hasta">
+          <span class="g-cap">Beyazlatma · Tek Seans</span>
+        </div>
+        <div class="g-item filterable" data-cat="klinik" data-cursor="Büyüt" data-reveal style="--d:.1s">
+          <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800&q=80&auto=format&fit=crop" alt="Cerrahi ünite">
+          <span class="g-cap">Cerrahi Ünite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal="zoom">
+        <div class="cta-ring r1"></div>
+        <div class="cta-ring r2"></div>
+        <span class="chip"><span class="dot"></span>Sıradaki Kare</span>
+        <h2 class="h-2">Bir sonraki gülüş sizinki olabilir.</h2>
+        <p>Ücretsiz ön görüşme ile başlayın; gerisini birlikte planlayalım.</p>
+        <div class="cta-actions">
+          <a href="randevu.html" class="btn">Randevu Al
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+            Nova Dental
+          </a>
+          <p>Nişantaşı'nda, tasarım ve teknolojiyi sakin bir klinik deneyimine dönüştüren estetik diş hekimliği stüdyosu.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Keşfet</h5>
+          <ul>
+            <li><a href="hizmetler.html">Hizmetler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>Hizmetler</h5>
+          <ul>
+            <li><a href="hizmetler.html">İmplant</a></li>
+            <li><a href="hizmetler.html">Gülüş Tasarımı</a></li>
+            <li><a href="hizmetler.html">İnvisalign</a></li>
+            <li><a href="hizmetler.html">Beyazlatma</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>İletişim</h5>
+          <ul>
+            <li>Abdi İpekçi Cad. No:23, Nişantaşı</li>
+            <li><a href="tel:+902120000000">+90 212 000 00 00</a></li>
+            <li><a href="mailto:merhaba@novadental.com.tr">merhaba@novadental.com.tr</a></li>
+            <li>Pzt–Cmt · 09:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-giant">NOVA<span class="hollow">DENTAL</span></div>
+      <div class="foot-bottom">
+        <span>© <span class="js-year">2026</span> Nova Dental. Tüm hakları saklıdır.</span>
+        <span>KVKK · Gizlilik · Çerez Politikası</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" role="dialog" aria-label="Fotoğraf büyütme">
+  <img src="" alt="">
+  <button class="lb-btn lb-prev" aria-label="Önceki"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M19 12H5m6-7l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="lb-btn lb-next" aria-label="Sonraki"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-7l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="lb-btn lb-close" aria-label="Kapat"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="lb-count">1 / 1</div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

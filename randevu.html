@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Randevu — Nova Dental</title>
+  <meta name="description" content="Ücretsiz ön görüşme ve 3D tarama için online randevu. Aynı gün dönüş garantisi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23121212'/><circle cx='50' cy='50' r='16' fill='white'/></svg>">
+</head>
+<body>
+
+<div class="canvas">
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+        Nova Dental
+      </a>
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="index.html">Anasayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+      <div class="head-cta">
+        <a href="randevu.html" class="btn" style="background:var(--panel); color:var(--ink)">Randevu Al
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="burger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <a class="m-link" href="index.html"><small>01</small>Anasayfa</a>
+    <a class="m-link" href="hizmetler.html"><small>02</small>Hizmetler</a>
+    <a class="m-link" href="hakkimizda.html"><small>03</small>Hakkımızda</a>
+    <a class="m-link" href="galeri.html"><small>04</small>Galeri</a>
+    <a class="m-link" href="blog.html"><small>05</small>Blog</a>
+    <a class="m-link" href="randevu.html"><small>06</small>Randevu</a>
+    <div class="m-foot">
+      <span class="chip"><span class="dot"></span>Nişantaşı, İstanbul</span>
+      <span class="chip"><span class="dot"></span>+90 212 000 00 00</span>
+    </div>
+  </div>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" data-reveal><a href="index.html">Anasayfa</a><span class="sep">/</span><span>Randevu</span></nav>
+      <h1 class="h-1" data-reveal style="--d:.05s">Bir dakikanızı alır,<br>gülüşünüzü değiştirir.</h1>
+      <p class="lead" data-reveal style="--d:.12s">Formu doldurun; aynı gün içinde sizi arayalım ve randevunuzu netleştirelim. Ön görüşme ve 3D tarama ücretsizdir.</p>
+    </div>
+  </section>
+
+  <!-- ============ APPOINTMENT ============ -->
+  <section class="section tight" style="padding-top:0">
+    <div class="wrap">
+      <div class="randevu-grid">
+
+        <!-- FORM -->
+        <div class="form-panel" data-reveal="left">
+          <form id="randevuForm" novalidate>
+            <h3>Randevu Talebi</h3>
+            <p>Alanlar * ile işaretlidir. Bilgileriniz KVKK kapsamında korunur.</p>
+            <div class="f-grid">
+              <div class="f-field">
+                <label for="rName">Ad Soyad *</label>
+                <input type="text" id="rName" name="name" placeholder="Ayşe Yılmaz" autocomplete="name">
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field">
+                <label for="rPhone">Telefon *</label>
+                <input type="tel" id="rPhone" name="phone" placeholder="0532 000 00 00" autocomplete="tel">
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field full">
+                <label for="rMail">E-posta *</label>
+                <input type="email" id="rMail" name="email" placeholder="ornek@eposta.com" autocomplete="email">
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field">
+                <label for="rService">Hizmet *</label>
+                <div class="select-wrap">
+                  <select id="rService" name="service">
+                    <option value="">Seçiniz</option>
+                    <option value="muayene">Ücretsiz Ön Görüşme + 3D Tarama</option>
+                    <option value="implant">İmplant</option>
+                    <option value="gulus">Gülüş Tasarımı</option>
+                    <option value="invisalign">İnvisalign / Şeffaf Plak</option>
+                    <option value="beyazlatma">Beyazlatma</option>
+                    <option value="kanal">Kanal Tedavisi</option>
+                    <option value="temizlik">Profesyonel Temizlik</option>
+                    <option value="cocuk">Çocuk Diş Hekimliği</option>
+                  </select>
+                </div>
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field">
+                <label for="rDoctor">Hekim Tercihi *</label>
+                <div class="select-wrap">
+                  <select id="rDoctor" name="doctor">
+                    <option value="">Seçiniz</option>
+                    <option value="farketmez">Fark etmez — ilk müsait hekim</option>
+                    <option value="elif">Dt. Elif Aydın (İmplantoloji)</option>
+                    <option value="kerem">Dt. Kerem Soylu (Estetik)</option>
+                    <option value="selin">Uzm. Dt. Selin Demir (Ortodonti)</option>
+                    <option value="aras">Uzm. Dt. Aras Yılmaz (Endodonti)</option>
+                    <option value="nil">Uzm. Dt. Nil Kaya (Pedodonti)</option>
+                  </select>
+                </div>
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field full">
+                <label for="rDate">Tarih * <span style="text-transform:none; font-weight:500; letter-spacing:0">(Pazar günleri kapalıyız)</span></label>
+                <input type="date" id="rDate" name="date">
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field full">
+                <label>Uygun Saatler *</label>
+                <div class="slots" id="slots"></div>
+                <input type="hidden" id="rTime" name="time">
+                <span class="f-err"></span>
+              </div>
+              <div class="f-field full">
+                <label for="rNote">Notunuz <span style="text-transform:none; font-weight:500; letter-spacing:0">(isteğe bağlı)</span></label>
+                <textarea id="rNote" name="note" placeholder="Şikayetiniz, diş hekimi korkunuz veya eklemek istedikleriniz..."></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn">
+                Randevu Talebini Gönder
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="form-note">Gönderim sonrası aynı gün dönüş yapılır.</span>
+            </div>
+          </form>
+
+          <!-- SUCCESS -->
+          <div class="form-success" id="formSuccess">
+            <div class="check-circle">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none"><path d="M20 7L9 18l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="h-3" style="margin-bottom:10px">Talebiniz alındı.</h3>
+            <p class="muted" style="max-width:40ch; margin:0 auto">Randevu özetiniz aşağıda. Onay için kısa süre içinde sizi arayacağız.</p>
+            <div class="success-summary">
+              <div><span>Ad Soyad</span><b id="sName">—</b></div>
+              <div><span>Hizmet</span><b id="sService">—</b></div>
+              <div><span>Hekim</span><b id="sDoctor">—</b></div>
+              <div><span>Tarih</span><b id="sDate">—</b></div>
+              <div><span>Saat</span><b id="sTime">—</b></div>
+            </div>
+            <div style="margin-top:30px">
+              <button class="btn btn-light" id="againBtn">Yeni Talep Oluştur</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIDE INFO -->
+        <div class="info-stack" data-reveal="right">
+          <div class="info-card dark">
+            <h4>Çalışma Saatleri</h4>
+            <div class="info-line"><span>Pazartesi – Cuma</span><b>09:00 – 19:00</b></div>
+            <div class="info-line"><span>Cumartesi</span><b>10:00 – 17:00</b></div>
+            <div class="info-line"><span>Pazar</span><b>Kapalı</b></div>
+          </div>
+          <div class="info-card">
+            <h4>İletişim</h4>
+            <div class="info-line"><span>Telefon</span><b>+90 212 000 00 00</b></div>
+            <div class="info-line"><span>WhatsApp</span><b>+90 532 000 00 00</b></div>
+            <div class="info-line"><span>E-posta</span><b>merhaba@novadental.com.tr</b></div>
+            <div class="info-line"><span>Adres</span><b>Abdi İpekçi Cad. No:23, Nişantaşı</b></div>
+          </div>
+          <div class="map-card">
+            <iframe
+              src="https://maps.google.com/maps?q=Abdi%20%C4%B0pek%C3%A7i%20Caddesi%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C4%B0stanbul&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Nova Dental konum haritası"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+            Nova Dental
+          </a>
+          <p>Nişantaşı'nda, tasarım ve teknolojiyi sakin bir klinik deneyimine dönüştüren estetik diş hekimliği stüdyosu.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Keşfet</h5>
+          <ul>
+            <li><a href="hizmetler.html">Hizmetler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>Hizmetler</h5>
+          <ul>
+            <li><a href="hizmetler.html">İmplant</a></li>
+            <li><a href="hizmetler.html">Gülüş Tasarımı</a></li>
+            <li><a href="hizmetler.html">İnvisalign</a></li>
+            <li><a href="hizmetler.html">Beyazlatma</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>İletişim</h5>
+          <ul>
+            <li>Abdi İpekçi Cad. No:23, Nişantaşı</li>
+            <li><a href="tel:+902120000000">+90 212 000 00 00</a></li>
+            <li><a href="mailto:merhaba@novadental.com.tr">merhaba@novadental.com.tr</a></li>
+            <li>Pzt–Cmt · 09:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-giant">NOVA<span class="hollow">DENTAL</span></div>
+      <div class="foot-bottom">
+        <span>© <span class="js-year">2026</span> Nova Dental. Tüm hakları saklıdır.</span>
+        <span>KVKK · Gizlilik · Çerez Politikası</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

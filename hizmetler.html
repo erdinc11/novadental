@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hizmetler — Nova Dental</title>
+  <meta name="description" content="İmplant, gülüş tasarımı, invisalign, beyazlatma ve koruyucu diş hekimliği. Şeffaf fiyatlar, dijital planlama.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23121212'/><circle cx='50' cy='50' r='16' fill='white'/></svg>">
+</head>
+<body>
+
+<div class="canvas">
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+        Nova Dental
+      </a>
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="index.html">Anasayfa</a>
+        <a href="hizmetler.html" class="active">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+      <div class="head-cta">
+        <a href="randevu.html" class="btn">Randevu Al
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="burger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <a class="m-link" href="index.html"><small>01</small>Anasayfa</a>
+    <a class="m-link" href="hizmetler.html"><small>02</small>Hizmetler</a>
+    <a class="m-link" href="hakkimizda.html"><small>03</small>Hakkımızda</a>
+    <a class="m-link" href="galeri.html"><small>04</small>Galeri</a>
+    <a class="m-link" href="blog.html"><small>05</small>Blog</a>
+    <a class="m-link" href="randevu.html"><small>06</small>Randevu</a>
+    <div class="m-foot">
+      <span class="chip"><span class="dot"></span>Nişantaşı, İstanbul</span>
+      <span class="chip"><span class="dot"></span>+90 212 000 00 00</span>
+    </div>
+  </div>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" data-reveal><a href="index.html">Anasayfa</a><span class="sep">/</span><span>Hizmetler</span></nav>
+      <h1 class="h-1" data-reveal style="--d:.05s">Her tedavi,<br>tek standart: kusursuz.</h1>
+      <p class="lead" data-reveal style="--d:.12s">Estetikten cerrahiye tüm hizmetlerimiz dijital planlama ile başlar. Kategoriye göre filtreleyin, detayları inceleyin.</p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES LIST ============ -->
+  <section class="section tight">
+    <div class="wrap">
+      <div class="filter-bar" data-target="#svcGrid" data-reveal>
+        <button class="f-chip active" data-filter="all">Tümü</button>
+        <button class="f-chip" data-filter="estetik">Estetik</button>
+        <button class="f-chip" data-filter="cerrahi">Cerrahi</button>
+        <button class="f-chip" data-filter="ortodonti">Ortodonti</button>
+        <button class="f-chip" data-filter="koruyucu">Koruyucu</button>
+      </div>
+
+      <div class="svc-detail-grid" id="svcGrid">
+        <article class="svc-detail filterable" data-cat="cerrahi" data-reveal style="--d:0s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80&auto=format&fit=crop" alt="İmplant tedavisi"></div>
+          <div class="body">
+            <h3>İmplant</h3>
+            <p>3D cerrahi rehberle milimetrik hassasiyette yerleştirilen İsviçre/Alman titanyum implantlar. Aynı gün geçici diş imkânı, ömür boyu takip.</p>
+            <div class="svc-meta"><span class="mini">45-60 dk</span><span class="mini">Dijital rehber</span><span class="mini">Ömür boyu garanti</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="estetik" data-reveal style="--d:.06s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=80&auto=format&fit=crop" alt="Gülüş tasarımı"></div>
+          <div class="body">
+            <h3>Gülüş Tasarımı</h3>
+            <p>Yüz oranlarınıza göre dijital olarak modellenen laminate veneer ve zirkonyum restorasyonlar. Prova aşamasında onayınız alınır.</p>
+            <div class="svc-meta"><span class="mini">2-3 seans</span><span class="mini">Dijital prova</span><span class="mini">7-10 gün</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="ortodonti" data-reveal style="--d:0s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80&auto=format&fit=crop" alt="Şeffaf plak tedavisi"></div>
+          <div class="body">
+            <h3>İnvisalign / Şeffaf Plak</h3>
+            <p>Çıkarılabilir, neredeyse görünmez plaklarla ortodonti. 3D simülasyonla tedavi sonucunuzu ilk gün görün. Diamond sağlayıcı.</p>
+            <div class="svc-meta"><span class="mini">6-18 ay</span><span class="mini">3D simülasyon</span><span class="mini">Diamond</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="estetik" data-reveal style="--d:.06s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?w=600&q=80&auto=format&fit=crop" alt="Diş beyazlatma"></div>
+          <div class="body">
+            <h3>Beyazlatma</h3>
+            <p>Klinik tipi beyazlatma ile tek seansta 3-8 ton açılma. Mine dostu jel, hassasiyet yönetimi ve kalıcılık kiti dahildir.</p>
+            <div class="svc-meta"><span class="mini">60 dk</span><span class="mini">Tek seans</span><span class="mini">Ev kiti dahil</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="cerrahi" data-reveal style="--d:0s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80&auto=format&fit=crop" alt="Kanal tedavisi"></div>
+          <div class="body">
+            <h3>Kanal Tedavisi</h3>
+            <p>Operasyon mikroskobu altında tek seansta tamamlanan ağrısız endodonti. Doğal dişinizi kurtarmak her zaman ilk hedef.</p>
+            <div class="svc-meta"><span class="mini">Tek seans</span><span class="mini">Mikroskop</span><span class="mini">Ağrısız</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="koruyucu" data-reveal style="--d:.06s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1609840112855-9ab5ad8f66e4?w=600&q=80&auto=format&fit=crop" alt="Profesyonel diş temizliği"></div>
+          <div class="body">
+            <h3>Koruyucu Hekimlik</h3>
+            <p>6 aylık kontroller, dijital çürük taraması, airflow ile profesyonel temizlik ve florür uygulamaları. Sorun başlamadan biter.</p>
+            <div class="svc-meta"><span class="mini">30 dk</span><span class="mini">Airflow</span><span class="mini">Hatırlatma sistemi</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="koruyucu" data-reveal style="--d:0s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581591524425-c7e0978865fc?w=600&q=80&auto=format&fit=crop" alt="Çocuk diş hekimliği"></div>
+          <div class="body">
+            <h3>Çocuk Diş Hekimliği</h3>
+            <p>Oyunlaştırılmış tanışma seansları, fissür örtücü ve travma takibi. Çocuklar buradan gülerek ayrılır — garantili.</p>
+            <div class="svc-meta"><span class="mini">Oyun temelli</span><span class="mini">Fissür örtücü</span><span class="mini">0-14 yaş</span></div>
+          </div>
+        </article>
+
+        <article class="svc-detail filterable" data-cat="ortodonti" data-reveal style="--d:.06s">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=600&q=80&auto=format&fit=crop" alt="Estetik braketler"></div>
+          <div class="body">
+            <h3>Estetik Ortodonti</h3>
+            <p>Şeffaf plakların uygun olmadığı vakalarda safir braketler ve lingual seçeneklerle görünmezliğe en yakın klasik ortodonti.</p>
+            <div class="svc-meta"><span class="mini">Safir braket</span><span class="mini">Lingual</span><span class="mini">Her yaş</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="left" data-reveal>
+          <span class="chip"><span class="dot"></span>Süreç</span>
+          <h2 class="h-2">Dört adımda yeni gülüşünüz.</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step-card" data-reveal style="--d:0s">
+          <div class="no">1</div>
+          <h4>Tanışma & 3D Tarama</h4>
+          <p>Ücretsiz ön görüşmede dijital taramanız yapılır, beklentileriniz dinlenir. Koltuk yok, baskı yok.</p>
+        </div>
+        <div class="step-card" data-reveal style="--d:.08s">
+          <div class="no">2</div>
+          <h4>Dijital Plan & Fiyat</h4>
+          <p>Tedaviniz ekranda modellenir; sonucu görür, yazılı fiyat teklifinizi alırsınız.</p>
+        </div>
+        <div class="step-card" data-reveal style="--d:.16s">
+          <div class="no">3</div>
+          <h4>Ağrısız Tedavi</h4>
+          <p>Bilgisayar kontrollü anestezi ve sakinleştirilmiş ortamda planlanan adımlar uygulanır.</p>
+        </div>
+        <div class="step-card" data-reveal style="--d:.24s">
+          <div class="no">4</div>
+          <h4>Takip & Garanti</h4>
+          <p>Kontrol hatırlatmaları bizden gelir. İmplant ve estetik işlemler garanti kapsamındadır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="split" style="align-items:start">
+        <div data-reveal="left">
+          <span class="chip"><span class="dot"></span>Şeffaf Fiyat</span>
+          <h2 class="h-2" style="margin:20px 0 18px">Sürprizsiz, yazılı, net.</h2>
+          <p class="muted" style="max-width:46ch; margin-bottom:26px">Aşağıdaki başlangıç fiyatları bilgilendirme amaçlıdır. Kesin fiyat, ücretsiz 3D tarama sonrası çıkarılan yazılı tedavi planında netleşir.</p>
+          <div class="cert-row">
+            <span class="chip"><span class="dot"></span>Vade farksız taksit</span>
+            <span class="chip"><span class="dot"></span>Anlaşmalı kurumlar</span>
+            <span class="chip"><span class="dot"></span>Sigorta evrak desteği</span>
+          </div>
+        </div>
+        <div class="price-panel" data-reveal="right">
+          <div class="price-row">
+            <div><div class="name">Ön Görüşme + 3D Tarama</div><div class="desc">Tedavi planı ve fiyat teklifi dahil</div></div>
+            <div class="amount">Ücretsiz</div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">İmplant (tek diş)</div><div class="desc">İsviçre/Alman marka, kron dahil</div></div>
+            <div class="amount">₺18.500<small>'den başlayan</small></div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">Gülüş Tasarımı</div><div class="desc">Laminate veneer, diş başı</div></div>
+            <div class="amount">₺9.000<small>'den başlayan</small></div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">İnvisalign</div><div class="desc">Tüm plaklar ve kontroller dahil</div></div>
+            <div class="amount">₺85.000<small>'den başlayan</small></div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">Beyazlatma</div><div class="desc">Klinik seans + ev kiti</div></div>
+            <div class="amount">₺7.500</div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">Kanal Tedavisi</div><div class="desc">Mikroskop destekli, tek seans</div></div>
+            <div class="amount">₺4.500<small>'den başlayan</small></div>
+          </div>
+          <div class="price-row">
+            <div><div class="name">Profesyonel Temizlik</div><div class="desc">Airflow + polisaj + florür</div></div>
+            <div class="amount">₺2.800</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal="zoom">
+        <div class="cta-ring r1"></div>
+        <div class="cta-ring r2"></div>
+        <span class="chip"><span class="dot"></span>Kararsız mı kaldınız?</span>
+        <h2 class="h-2">Ücretsiz tarama ile başlayın.</h2>
+        <p>Hangi tedaviye ihtiyacınız olduğunu birlikte netleştirelim — dijital tarama ve plan tamamen ücretsiz.</p>
+        <div class="cta-actions">
+          <a href="randevu.html" class="btn">Randevu Al
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+            Nova Dental
+          </a>
+          <p>Nişantaşı'nda, tasarım ve teknolojiyi sakin bir klinik deneyimine dönüştüren estetik diş hekimliği stüdyosu.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Keşfet</h5>
+          <ul>
+            <li><a href="hizmetler.html">Hizmetler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>Hizmetler</h5>
+          <ul>
+            <li><a href="hizmetler.html">İmplant</a></li>
+            <li><a href="hizmetler.html">Gülüş Tasarımı</a></li>
+            <li><a href="hizmetler.html">İnvisalign</a></li>
+            <li><a href="hizmetler.html">Beyazlatma</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>İletişim</h5>
+          <ul>
+            <li>Abdi İpekçi Cad. No:23, Nişantaşı</li>
+            <li><a href="tel:+902120000000">+90 212 000 00 00</a></li>
+            <li><a href="mailto:merhaba@novadental.com.tr">merhaba@novadental.com.tr</a></li>
+            <li>Pzt–Cmt · 09:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-giant">NOVA<span class="hollow">DENTAL</span></div>
+      <div class="foot-bottom">
+        <span>© <span class="js-year">2026</span> Nova Dental. Tüm hakları saklıdır.</span>
+        <span>KVKK · Gizlilik · Çerez Politikası</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
